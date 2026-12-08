@@ -39,5 +39,6 @@ clang++ -std=c++17 src/main.cpp -o blackjack
 
 ## Documentation
 
-- [Project documentation](docs/CIS7_Blackjack_Documentation.docx)
-- [Pseudocode](docs/CIS7_Blackjack_Pseudocode.docx)
+- [Project documentation](CIS7_Casino_Blackjack/Documentation/CIS7_Blackjack_Documentation.docx)
+- [Pseudocode](CIS7_Casino_Blackjack/Documentation/CIS7_Blackjack_Pseudocode.docx)
+- [Test-run screenshots](CIS7_Casino_Blackjack/Test_Runs)

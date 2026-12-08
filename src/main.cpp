@@ -11,7 +11,7 @@
 #include <array>
 #include <iomanip>
 #include <iostream>
-#include <limits>
+#include <sstream>
 #include <random>
 #include <string>
 #include <vector>
@@ -192,17 +192,16 @@ void printChance(const string &label, const vector<Hand> &hands,
 
 // Return false on end-of-input so the game can exit cleanly.
 bool getChoice(int &choice, int low, int high) {
-    while (true) {
-        if (cin >> choice && choice >= low && choice <= high) {
-            cin.ignore(numeric_limits<streamsize>::max(), '\n');
+    string line;
+    while (getline(cin, line)) {
+        istringstream input(line);
+        char extra;
+        if (input >> choice && !(input >> extra) && choice >= low && choice <= high)
             return true;
-        }
-        if (cin.eof() || cin.bad())
-            return false;
-        cin.clear();
-        cin.ignore(numeric_limits<streamsize>::max(), '\n');
+
         cout << "Enter a number from " << low << " to " << high << ": ";
     }
+    return false;
 }
 
 bool playHand(vector<Hand> &hands, size_t index, Card upcard,
