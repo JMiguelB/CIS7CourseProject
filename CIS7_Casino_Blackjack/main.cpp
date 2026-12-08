@@ -2,8 +2,8 @@
  * File:   main.cpp
  * Author: J Miguel Belarmino
  * Created on Dec 7, 2026
- * Purpose: CIS 7 Course Project - Case 4: Casino Blackjack
- *          One 52-card deck. Bets are stored in cents.
+ * Purpose: CIS 7 Course Project Case 4: Casino Blackjack
+ *          One 52-card deck.
  */
 
 //System Libraries
@@ -334,7 +334,7 @@ int main() {
     int balance = 10000;
 
     //Map/Process the Inputs -> Outputs
-    cout << "CIS 7 - Casino Blackjack\n";
+    cout << "CIS 7 Casino Blackjack" << endl;
     while (balance >= 100) {
         cout << "\nBalance: $" << fixed << setprecision(2) << balance / 100.0
              << "\nEnter a whole-dollar bet (0 to quit): ";

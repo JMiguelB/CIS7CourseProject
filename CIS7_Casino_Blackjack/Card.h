@@ -1,8 +1,7 @@
 /*
  * File:   Card.h
  * Author: J Miguel Belarmino
- * Created on Dec 7, 2026
- * Purpose: Specification for the Card and Hand structures
+ * Purpose: Specification for the Card and Player structures
  */
 
 #ifndef CARD_H
@@ -19,6 +18,13 @@ struct Hand {
     std::vector<Card> cards;
     int bet = 0;
     bool fromSplit = false;
+};
+
+struct Player {
+    int chips;
+    int bet;
+    int wins;
+    int rounds;
 };
 
 #endif /* CARD_H */
