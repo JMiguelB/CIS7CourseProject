@@ -25,7 +25,7 @@ The program shows the player's chance of winning **if they stand with their curr
 
 ## How to Build and Run
 
-Open the `CIS7_Casino_Blackjack` folder in Terminal. From the folder containing this README and `src/`, run:
+Open the repository folder in Terminal and run:
 
 ```bash
 clang++ -std=c++17 src/main.cpp -o blackjack
@@ -36,3 +36,8 @@ clang++ -std=c++17 src/main.cpp -o blackjack
 2. Enter `1` to hit or `2` to stand. Enter `3` to double down or `4` to split when those options appear.
 3. After the round, review the result and your updated balance.
 4. Enter `0` at the betting prompt to quit.
+
+## Documentation
+
+- [Project documentation](docs/CIS7_Blackjack_Documentation.docx)
+- [Pseudocode](docs/CIS7_Blackjack_Pseudocode.docx)
